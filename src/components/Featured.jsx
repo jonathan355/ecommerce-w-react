@@ -7,7 +7,7 @@ const Featured = () => {
      
         console.log(books);
         console.log();
-        function getFiveStarBooks() {}
+        
     
     return (
      <section id="features">
